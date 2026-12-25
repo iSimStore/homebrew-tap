@@ -1,6 +1,6 @@
 cask "simstore" do
-  version "1.3.0"
-  sha256 "8af18dcd1fe7e1eee530b540c33fa989661da15786ac3f7ffc149cbbc7dfa9c2"
+  version "1.3.1"
+  sha256 "e5b215c3873b7d7e6bb3fe8322e477bc6c929747e09bfddbe4fa614fa3a5bfa9"
 
   url "https://github.com/iSimStore/simstore/releases/download/#{version}/SimStore.app.tar.bz2"
   name "SimStore"
